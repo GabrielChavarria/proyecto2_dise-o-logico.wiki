@@ -20,13 +20,13 @@ Calculadora digital implementada en una FPGA Tang Nano 9k que captura dos númer
 
 ## Uso Rápido de la Calculadora
 
-```
+
 1. Ingresá el primer número (0-999)
 2. Presioná A para confirmar
 3. Ingresá el segundo número (0-999)
 4. Presioná B para ver la suma
 5. Presioná D para reiniciar
-```
+
 
 ---
 
