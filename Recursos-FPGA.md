@@ -1,4 +1,4 @@
-# 6.1 Recursos FPGA
+# Recursos FPGA
 
 ## Herramientas
 - **Síntesis**: Yosys 0.26+1
